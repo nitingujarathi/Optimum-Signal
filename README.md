@@ -59,7 +59,9 @@ nano ~/.config/optimum-feed.key
 
 Paste your `ofk_...` API key on a single line.
 
-Save and exit the editor.
+1. Press Ctrl + O to save.
+2. Press Enter to confirm the filename.
+3. Press Ctrl + X to exit Nano.
 
 **Important:** Never share your API key or commit it to GitHub.
 
