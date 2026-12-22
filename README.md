@@ -53,8 +53,8 @@ Create a secure configuration directory and key file:
 
 ```bash
 mkdir -p ~/.config
-install -m 600 /dev/null ~/.config/optimum-feed.key
-nano ~/.config/optimum-feed.key
+install -m 600 /dev/null ~/.config/hlfeed.key
+nano ~/.config/hlfeed.key
 ```
 
 Paste your `ofk_...` API key on a single line.
