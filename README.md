@@ -65,10 +65,10 @@ Save and exit the editor.
 
 ### Step 4. Run the latency benchmark
 
-Start by testing the Washington, D.C. endpoint:
+Start by testing the Tokyo endpoint:
 
 ```bash
-hlfeed bench -metro iad -feed tob -samples 200
+hlfeed bench -metro nrt -feed tob -samples 200
 ```
 
 You can also test other regions:
@@ -79,6 +79,8 @@ You can also test other regions:
 | Ohio | `cmh` |
 | Washington, D.C. | `iad` |
 | London | `lhr` |
+
+(Change nrt to iad, cmh, or lhr depending on which region you want to demo.)
 
 For example, to benchmark from Tokyo:
 
