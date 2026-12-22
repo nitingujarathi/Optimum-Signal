@@ -95,7 +95,7 @@ hlfeed bench -metro nrt -feed tob -samples 200
 Run the following command to receive live BTC and ETH top-of-book updates:
 
 ```bash
-hlfeed -feed tob -metro nrt -key-file ~/.config/optimum-feed.key -symbols BTC,ETH
+hlfeed -feed tob -metro nrt -key-file ~/.config/hlfeed.key -symbols BTC,ETH
 ```
 
 ---
