@@ -23,7 +23,7 @@ This repository helps developers connect to Optimum Signal, stream live market d
 - Optimum Signal API key ([Get a $1 trial](https://www.getoptimum.xyz/traders))
 - Go 1.21 or later
 
-Note: You can also follow this guide using a regular terminal (PowerShell, VS Code, Cursor, or any other terminal).
+*You can also follow this guide using a regular terminal (PowerShell, VS Code, Cursor, or any other terminal).*
 
 ---
 
