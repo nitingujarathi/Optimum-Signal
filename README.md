@@ -21,7 +21,7 @@ This repository helps developers connect to Optimum Signal, stream live market d
 
 - GitHub account (for Codespaces)
 - Optimum Signal API key ([Get a $1 trial](https://www.getoptimum.xyz/traders))
-- Go 1.21 or later
+- Go 1.27.3 or later
 
 *You can also follow this guide using a regular terminal (PowerShell, VS Code, Cursor, or any other terminal).*
 
@@ -43,7 +43,7 @@ Run the following command in your terminal:
 go install github.com/getoptimum/hyperliquid-feed/cmd/hlfeed@latest
 ```
 
-Add Go binaries to your PATH:
+Add Go binaries to your PATH (this lasts for the current terminal session):
 
 ```bash
 export PATH="$PATH:$(go env GOPATH)/bin"
@@ -124,7 +124,7 @@ You can test Optimum Signal with a 24-hour trial for **$1**.
 - The 24-hour period starts when your API key first connects.
 - The trial ends no later than 14 days after purchase.
 - After a successful connection, the selected subscription price is charged automatically when the trial ends.
-- Cancel through the Optimum Console if you only want to test the feed.
+- Cancel anytime in the Optimum Console under Billing if you only want to test the feed.
 
 [Start your $1 trial →](https://console.getoptimum.xyz/)
 
