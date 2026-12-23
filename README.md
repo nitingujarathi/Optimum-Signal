@@ -1,4 +1,4 @@
-# Optimum Signal – Live Latency Demo
+# Optimum Signal – Live Latency Guide
 
 A hands-on demonstration of **Optimum Signal's low-latency Hyperliquid market data feed**, featuring live data streaming and latency benchmarking against the public Hyperliquid feed.
 
